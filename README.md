@@ -12,6 +12,43 @@
 
 ---
 
+## 效果预览
+
+![终端美化效果封面](docs/images/00-cover.png)
+
+*安装前后对比，同一台机器、同一个目录。完整图文见 [docs/article.md](docs/article.md) 与 [带样式的 HTML 版](docs/article.html)。*
+
+**安装前** —— 默认的 Linux Mint 终端：
+
+![安装前：默认 Linux Mint 终端](docs/images/01-before.png)
+
+*系统字体、系统配色，提示符只有用户名和路径，文件没有图标。*
+
+**安装后** —— Starship 色带 + Catppuccin Mocha + eza 图标：
+
+![安装后：Starship 提示符](docs/images/02-prompt.png)
+
+*同一目录的最终效果：系统图标、目录、Git 分支/状态、语言版本、时间和命令耗时都收进一条 Powerline 色带。*
+
+<details>
+<summary>更多效果（调色板 / eza 长列表 / eza 目录树）</summary>
+
+![Catppuccin Mocha 调色板](docs/images/03-palette.png)
+
+*Catppuccin Mocha 的 26 种颜色；终端 ANSI 16 色也使用同一套色值。*
+
+![eza 长列表](docs/images/04-eza.png)
+
+*`ll` 的 eza 长列表：图标、权限、大小、Git 状态一屏可见。*
+
+![eza 目录树](docs/images/05-tree.png)
+
+*`lt` 的目录树：两级结构，文件夹优先。*
+
+</details>
+
+---
+
 ## 1. 环境要求
 
 | 项目 | 要求 |
